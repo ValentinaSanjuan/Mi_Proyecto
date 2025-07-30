@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(211, 226, 226);
+}
+#Caja1{
+    background-color: brown;
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+}
+#Caja2{
+    background-color: rgb(76, 156, 185);
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+}
+#Caja3{
+    background-color: rgb(108, 64, 251);
+    width: 200px;
+    height: 200px;
+}
+#Caja4{
+    background-color: rgb(238, 162, 238);
+    width: 200px;
+    height: 200px;
+    
+}
+a{
+    font-size: 80px;
+    padding: 20px;
+    padding-top: 400px;
+}
+.bordeAncho{
+    border: 7px solid blue;
+}
